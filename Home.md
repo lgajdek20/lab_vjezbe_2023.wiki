@@ -6,6 +6,6 @@
 |Prioritet|1|
 |Izvor/Porijeklo|Nastavnici kolegija Programsko Inženjerstvo|
 
-<img src="[markdownmonstericon](https://github.com/lgajdek20/lab_vjezbe_2023/blob/main/Bez%20naslova.png)"
+<img src="https://github.com/lgajdek20/lab_vjezbe_2023/blob/main/Bez%20naslova.png"
      alt="Slika 1 - Unos novog studenta"
      style="float: left; margin-right: 10px;" />
